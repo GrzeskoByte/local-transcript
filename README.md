@@ -3,6 +3,8 @@
 Privacy-first **desktop** meeting recorder with on-demand transcription. Record first,
 transcribe later — everything stays on your device.
 
+Website and downloads: [transcript.sierock.com](https://transcript.sierock.com/)
+
 Built with Tauri v2 (TypeScript + React frontend, Rust backend). Transcription shells
 out to an already-installed native CLI (`whisper-cli` or
 [voxtype](https://voxtype.io/)), which unlocks larger, more accurate models
@@ -205,6 +207,16 @@ Verify order: typecheck → unit → e2e. See `bench/README.md` for the harness.
 - `DESIGN.md` — design tokens, components, spacing rules (single source of truth for UI).
 - `AGENTS.md` — contributor/agent notes: stack gotchas, command order, MVP rules.
 - `bench/README.md` — accuracy harness usage and fixture docs.
+
+## More by Grzegorz Sierocki
+
+Find all my work at [sierock.com](https://sierock.com/).
+
+- [Equivaleat](https://equivaleat.sierock.com/): find food swaps that fit your allergies and diet
+- [Claude mode for PM](https://github.com/GrzeskoByte/claude-for-PM): plan sprints and delegate work to agents in Claude Code
+- [Claude Gambler](https://github.com/GrzeskoByte/claude-casino): a pixel-art slot machine that spins while Claude works
+- [Claude Work Visualized](https://github.com/GrzeskoByte/claude-work-visualized): a live, animated map of the files Claude works on
+- [OmaGrid](https://github.com/GrzeskoByte/OmaGrid): keyboard-only mouse control for Omarchy (Hyprland)
 
 ## License
 
