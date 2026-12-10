@@ -130,9 +130,15 @@ the accounts, recordings, transcripts, models and the encryption key.
 proxy, the settings for each SSO provider, a Keycloak demo, backup and restore,
 and account recovery.
 
-**Images** (`ghcr.io/grzeskobyte/local-transcribe`): `latest` and `<version>` are
+**Images** (`ghcr.io/grzeskobyte/local-transcribe`, mirrored to Docker Hub as
+[`greg91/local-transcribe`](https://hub.docker.com/r/greg91/local-transcribe) —
+same digests, use either in `LT_IMAGE`): `latest` and `<version>` are
 the CPU image (Linux amd64 and arm64). `cuda` and `<version>-cuda` are the NVIDIA
 image (amd64). Release candidates such as `0.1.27-rc.1` get only their version tag.
+Every push to the `server` branch publishes `edge` / `edge-cuda` (untested
+builds — pin a version for production). Every image is also tagged `sha-<commit>` (`sha-<commit>-cuda`) and labelled with
+the full commit (`org.opencontainers.image.revision`), so a running server can be
+traced to its source: `docker inspect --format '{{ index .Config.Labels "org.opencontainers.image.revision" }}' <image>`.
 The server's design and API are in [`docs/SERVER.md`](docs/SERVER.md).
 
 ## Requirements

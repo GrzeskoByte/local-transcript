@@ -65,8 +65,13 @@ FROM debian:bookworm-slim AS runtime-base-cpu
 FROM nvidia/cuda:${CUDA_VERSION}-runtime-ubuntu24.04 AS runtime-base-cuda
 FROM runtime-base-${VARIANT} AS runtime
 ARG VERSION=dev
+# Traceability: the commit and time the image was built from (set by server-image.yml).
+ARG VCS_REF=unknown
+ARG CREATED=unknown
 LABEL org.opencontainers.image.source="https://github.com/GrzeskoByte/local-transcript" \
       org.opencontainers.image.version="${VERSION}" \
+      org.opencontainers.image.revision="${VCS_REF}" \
+      org.opencontainers.image.created="${CREATED}" \
       org.opencontainers.image.licenses="MIT AND Apache-2.0 AND CC-BY-4.0 AND OFL-1.1"
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
